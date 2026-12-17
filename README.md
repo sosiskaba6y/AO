@@ -1,8 +1,9 @@
 # Ambient Occlusion for EEVEE Next
 Small vibe-coded addon
 
-# How it looks:
-<img width="490" height="162" alt="image" src="https://github.com/user-attachments/assets/123dd63b-4a8d-425b-b936-48cb021ab22f" />
+## How it looks:
+<img width="485" height="131" alt="image" src="https://github.com/user-attachments/assets/bbe8e847-c05f-46d8-a2c0-36362b257ced" />
+
 
 
 ## Requirements
